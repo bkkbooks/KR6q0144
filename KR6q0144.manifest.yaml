@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR6q0144/v1
+canonical_location: https://kanripo.org/bkk/KR6q0144/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 初學記
+  identifiers:
+    alt_id:
+    - X63n1253
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X63/X63n1253.xml
+    old_id: X63n1253
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0144_000.yaml, hash: 'sha256:832455fea11848c8c8ec93ec58eaeec5776e8b23bc26590cbe1c8b09adfd17ff'}
+  - {seq: 1, filename: KR6q0144_001.yaml, hash: 'sha256:1dcf6a72ef8d2d5663150a872298e7572b29ebb0de4d5b3cb69dd2be973ab7e9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0144_000.markers.yaml, hash: 'sha256:bb44de476a5e272404461c912fb2cba436abfabada2fc7ee9fd9d61cd33f4887'}
+  - {seq: 1, role: markers, filename: assets/KR6q0144_001.markers.yaml, hash: 'sha256:20f150cae894db294945240482e7300096e43b503e14ecc7b3ec1f4b065877f7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0144_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1253-A 白雲祖師初學記序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0144_X_000-mulu-2
+    span:
+    - front
+    - 299
+    - 299
+  label: 初學記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0144_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 11295
+  label: 初學記
+  type: juan
+  level: 1
+hash: sha256:84951cff75db3c0706a82f28de5ce52476254bc8c1bf210522c15a764b43022b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
