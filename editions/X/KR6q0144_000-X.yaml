@@ -1,14 +1,11 @@
 canonical_identifier: bkk:krp/KR6q0144/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 白雲祖師初學記序初學記者白雲祖師清覺之所作也覺公以先聖之後為瞿曇之學文字語言所以開羣迷引後進發揚三乘十地之要使之入佛知見惟恐人不為佛其心切切如此夫人生而靜天之性也感於物而動性之情也生而靜故各具此靈明知覺之妙感而動故皆有障菽流蕩之失釋氏有憂之祛其障蔽返其流蕩或勸或誘或怖或證使歸於一乘然而六道眾生波旬外道其趣不一佛以正道扶持救護千經萬偈不憚於煩者良以此也夫玉不琢不成器人不學不知道白雲祖師敷揚演說以惠一切俾由初地以至十地直與如來等正妙覺其與佛心何以異哉白雲宗主明仁奉以奏御聖上乙覽之餘命錄入大藏以傳久遠是亦如來開悟羣生之仁也孟頫豈勝歡喜讚歎之至謹敘于卷首云皇慶二年三月七日集賢侍講學士中奉大夫趙孟頫序
   hash: sha256:ac97e1ef52b76e944793b08f6035fec6f1d95ec1e377f4d34ba6b55a2b5079cc
   markers:
   - {type: 序, offset: 0, content: No. 1253-A 白雲祖師初學記序, id: KR6q0144_X_000-mulu-1, level: '1'}
   - {type: 其他, offset: 299, content: 初學記, id: KR6q0144_X_000-mulu-2, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 初學記
   edition:
@@ -17,4 +14,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X63/X63n1253.xml
     old_id: X63n1253
-hash: sha256:a1f9c902f66d72ce142345d0ab3291bceffe951b2a4ecdac7e82b9a7d899d33e
+hash: sha256:ffcbf75319ffe19418a6f581e46cb90620c1d904b5fb3bf46e1e86c6675e4507

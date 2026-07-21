@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0144_000-X.yaml, hash: 'sha256:a1f9c902f66d72ce142345d0ab3291bceffe951b2a4ecdac7e82b9a7d899d33e'}
+  - {seq: 0, filename: KR6q0144_000-X.yaml, hash: 'sha256:ffcbf75319ffe19418a6f581e46cb90620c1d904b5fb3bf46e1e86c6675e4507'}
   - {seq: 1, filename: KR6q0144_001-X.yaml, hash: 'sha256:d1388ec21de36c2c303f9c47e02a3e98d50015bd87c50082fff7cae5fd9c642b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0144_000-X.markers.yaml, hash: 'sha256:e3d487be2eef759c31edb8aa355b1df4b0ce640659bd5c765f964205cf211d28'}
+  - {seq: 0, role: markers, filename: assets/KR6q0144_000-X.markers.yaml, hash: 'sha256:5af9785e885a8d32e2500b4994c502b7394302d418fea324c010e00241406390'}
   - {seq: 1, role: markers, filename: assets/KR6q0144_001-X.markers.yaml, hash: 'sha256:73b76513aac201c3333e7b8ccee04e7b59e360a7986324922fa6175290f1045d'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0144_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1253-A 白雲祖師初學記序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0144_X_000-mulu-2
     span:
-    - front
+    - body
     - 299
     - 299
   label: 初學記
@@ -55,4 +55,4 @@ table_of_contents:
   label: 初學記
   type: juan
   level: 1
-hash: sha256:b27fb9debacc9fa17c667b035e68b50a80cad0bec3781570f1ac2415a3f7e6b2
+hash: sha256:2da07671ff23b1e67c01a71c66da70066aea88dd802eea41097d16aef2de7acf
